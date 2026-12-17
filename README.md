@@ -1,6 +1,6 @@
 # Matej Bicej
 
-**Solutions Architect | Distributed Systems, Cloud & Applied AI**
+**Lead Solutions Architect | Enterprise AI, Cloud and Data**
 
 I enjoy building systems that do more than work in a demo. My background spans cloud modernization, data platforms, enterprise integration, and applied AI, with experience leading engineering teams and working directly with business stakeholders.
 
