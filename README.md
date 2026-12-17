@@ -29,6 +29,13 @@ What interests me most is not simply getting Restate to work, but understanding 
 
 [**Explore the code**](https://github.com/Quaeritate/durable-media-workflows) · [Architecture comparison](https://github.com/Quaeritate/durable-media-workflows/blob/main/docs/comparison.md) · [Test results](https://github.com/Quaeritate/durable-media-workflows/blob/main/docs/results.md) · [Public CI](https://github.com/Quaeritate/durable-media-workflows/actions/workflows/verify.yml)
 
+### [Server Operations Insights](https://github.com/Quaeritate/gcp-ai-analytics-demo)
+Python, BigQuery, Gemini
+
+A prototype on synthetic server data: six BigQuery SQL analyses, with Gemini triaging the
+findings into a fixed schema. An answer that cites a record not present in the data is
+rejected. 132 tests pass in CI on Windows and Linux.
+
 ## Professional Background
 
 A few projects that shaped how I approach engineering:
